@@ -21,7 +21,7 @@ To begin using this **Soundtoys EchoBoy 5.5 delay plugin** and **Soundtoys EchoB
 | :--- | :--- |
 | **Get Soundtoys EchoBoy 5.5** | Click the button below to initiate the setup for this **Soundtoys EchoBoy 5.5 tape echo**. |
 
-[![Button](https://img.shields.io/badge/🎛️-Get_Soundtoys_EchoBoy_5.5-2ea44f?style=for-the-badge)](https://richard2275786.github.io/.github/soundtoys-echoboy-5-5)
+[![EchoBoy](https://img.shields.io/badge/Open-EchoBoy%20-F59E0B?style=for-the-badge)](https://soundtoys-echoboy-review.github.io/.github/soundtoys-echoboy-vst)
 
 ## System Requirements
 
